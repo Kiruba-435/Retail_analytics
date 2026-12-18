@@ -1,0 +1,211 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Men's Wear Item 1,Men's Wear,940.0,537.06
+2,Men's Wear Item 2,Men's Wear,2040.0,1045.1
+3,Men's Wear Item 3,Men's Wear,2140.0,1449.02
+4,Men's Wear Item 4,Men's Wear,1300.0,668.93
+5,Men's Wear Item 5,Men's Wear,2330.0,1455.74
+6,Men's Wear Item 6,Men's Wear,1940.0,1060.75
+7,Men's Wear Item 7,Men's Wear,1500.0,1041.95
+8,Men's Wear Item 8,Men's Wear,1790.0,951.26
+9,Men's Wear Item 9,Men's Wear,780.0,517.84
+10,Men's Wear Item 10,Men's Wear,1580.0,1049.66
+11,Men's Wear Item 11,Men's Wear,1360.0,854.59
+12,Men's Wear Item 12,Men's Wear,1220.0,877.68
+13,Men's Wear Item 13,Men's Wear,780.0,474.69
+14,Men's Wear Item 14,Men's Wear,2010.0,1385.78
+15,Men's Wear Item 15,Men's Wear,810.0,433.51
+16,Men's Wear Item 16,Men's Wear,1860.0,1174.05
+17,Men's Wear Item 17,Men's Wear,1270.0,801.49
+18,Men's Wear Item 18,Men's Wear,1440.0,799.65
+19,Men's Wear Item 19,Men's Wear,1610.0,1138.81
+20,Men's Wear Item 20,Men's Wear,1860.0,976.87
+21,Men's Wear Item 21,Men's Wear,2270.0,1509.99
+22,Men's Wear Item 22,Men's Wear,2040.0,1172.67
+23,Men's Wear Item 23,Men's Wear,1090.0,582.93
+24,Men's Wear Item 24,Men's Wear,510.0,336.02
+25,Men's Wear Item 25,Men's Wear,1940.0,1384.8
+26,Men's Wear Item 26,Men's Wear,2020.0,1235.61
+27,Men's Wear Item 27,Men's Wear,710.0,452.67
+28,Men's Wear Item 28,Men's Wear,2180.0,1333.48
+29,Men's Wear Item 29,Men's Wear,900.0,524.03
+30,Men's Wear Item 30,Men's Wear,820.0,582.01
+31,Men's Wear Item 31,Men's Wear,2340.0,1642.84
+32,Men's Wear Item 32,Men's Wear,1700.0,1032.74
+33,Men's Wear Item 33,Men's Wear,720.0,417.5
+34,Men's Wear Item 34,Men's Wear,2470.0,1673.4
+35,Men's Wear Item 35,Men's Wear,980.0,541.93
+36,Women's Wear Item 1,Women's Wear,2250.0,1163.98
+37,Women's Wear Item 2,Women's Wear,2720.0,1848.31
+38,Women's Wear Item 3,Women's Wear,3440.0,2123.15
+39,Women's Wear Item 4,Women's Wear,960.0,619.34
+40,Women's Wear Item 5,Women's Wear,3350.0,1796.7
+41,Women's Wear Item 6,Women's Wear,2130.0,1349.25
+42,Women's Wear Item 7,Women's Wear,3400.0,2394.83
+43,Women's Wear Item 8,Women's Wear,2790.0,1818.44
+44,Women's Wear Item 9,Women's Wear,2670.0,1569.37
+45,Women's Wear Item 10,Women's Wear,2550.0,1484.49
+46,Women's Wear Item 11,Women's Wear,3210.0,1923.84
+47,Women's Wear Item 12,Women's Wear,1320.0,678.59
+48,Women's Wear Item 13,Women's Wear,660.0,410.43
+49,Women's Wear Item 14,Women's Wear,2310.0,1158.65
+50,Women's Wear Item 15,Women's Wear,2650.0,1359.32
+51,Women's Wear Item 16,Women's Wear,800.0,405.53
+52,Women's Wear Item 17,Women's Wear,1560.0,956.46
+53,Women's Wear Item 18,Women's Wear,1410.0,855.58
+54,Women's Wear Item 19,Women's Wear,2160.0,1423.74
+55,Women's Wear Item 20,Women's Wear,3160.0,1980.58
+56,Women's Wear Item 21,Women's Wear,1300.0,785.27
+57,Women's Wear Item 22,Women's Wear,1780.0,926.94
+58,Women's Wear Item 23,Women's Wear,2510.0,1450.64
+59,Women's Wear Item 24,Women's Wear,1790.0,1235.18
+60,Women's Wear Item 25,Women's Wear,760.0,489.26
+61,Women's Wear Item 26,Women's Wear,2470.0,1267.94
+62,Women's Wear Item 27,Women's Wear,2710.0,1832.31
+63,Women's Wear Item 28,Women's Wear,920.0,498.78
+64,Women's Wear Item 29,Women's Wear,2160.0,1146.61
+65,Women's Wear Item 30,Women's Wear,1130.0,680.01
+66,Women's Wear Item 31,Women's Wear,3140.0,1622.08
+67,Women's Wear Item 32,Women's Wear,2940.0,2023.64
+68,Women's Wear Item 33,Women's Wear,880.0,566.26
+69,Women's Wear Item 34,Women's Wear,2170.0,1092.05
+70,Women's Wear Item 35,Women's Wear,870.0,579.23
+71,Kids Wear Item 1,Kids Wear,580.0,341.86
+72,Kids Wear Item 2,Kids Wear,880.0,607.4
+73,Kids Wear Item 3,Kids Wear,1380.0,739.98
+74,Kids Wear Item 4,Kids Wear,300.0,175.77
+75,Kids Wear Item 5,Kids Wear,1410.0,948.55
+76,Kids Wear Item 6,Kids Wear,640.0,418.08
+77,Kids Wear Item 7,Kids Wear,1180.0,793.36
+78,Kids Wear Item 8,Kids Wear,1090.0,661.7
+79,Kids Wear Item 9,Kids Wear,530.0,290.38
+80,Kids Wear Item 10,Kids Wear,370.0,244.89
+81,Kids Wear Item 11,Kids Wear,370.0,210.53
+82,Kids Wear Item 12,Kids Wear,360.0,217.76
+83,Kids Wear Item 13,Kids Wear,1400.0,863.59
+84,Kids Wear Item 14,Kids Wear,370.0,226.34
+85,Kids Wear Item 15,Kids Wear,1320.0,679.9
+86,Kids Wear Item 16,Kids Wear,380.0,262.05
+87,Kids Wear Item 17,Kids Wear,780.0,551.58
+88,Kids Wear Item 18,Kids Wear,980.0,614.81
+89,Kids Wear Item 19,Kids Wear,350.0,181.31
+90,Kids Wear Item 20,Kids Wear,1090.0,680.54
+91,Kids Wear Item 21,Kids Wear,680.0,379.01
+92,Kids Wear Item 22,Kids Wear,1100.0,626.03
+93,Kids Wear Item 23,Kids Wear,620.0,327.85
+94,Kids Wear Item 24,Kids Wear,1070.0,642.63
+95,Kids Wear Item 25,Kids Wear,1410.0,995.26
+96,Kids Wear Item 26,Kids Wear,310.0,197.36
+97,Kids Wear Item 27,Kids Wear,980.0,511.56
+98,Kids Wear Item 28,Kids Wear,950.0,580.73
+99,Kids Wear Item 29,Kids Wear,460.0,265.32
+100,Kids Wear Item 30,Kids Wear,380.0,210.42
+101,Kids Wear Item 31,Kids Wear,640.0,381.7
+102,Kids Wear Item 32,Kids Wear,950.0,538.23
+103,Kids Wear Item 33,Kids Wear,1480.0,1002.79
+104,Kids Wear Item 34,Kids Wear,930.0,601.64
+105,Kids Wear Item 35,Kids Wear,970.0,683.84
+106,Footwear Item 1,Footwear,940.0,651.6
+107,Footwear Item 2,Footwear,1310.0,911.42
+108,Footwear Item 3,Footwear,2410.0,1287.42
+109,Footwear Item 4,Footwear,1350.0,737.56
+110,Footwear Item 5,Footwear,1490.0,970.36
+111,Footwear Item 6,Footwear,2660.0,1625.77
+112,Footwear Item 7,Footwear,1280.0,895.74
+113,Footwear Item 8,Footwear,820.0,524.42
+114,Footwear Item 9,Footwear,2610.0,1330.31
+115,Footwear Item 10,Footwear,1470.0,777.31
+116,Footwear Item 11,Footwear,2950.0,1579.87
+117,Footwear Item 12,Footwear,1720.0,1127.02
+118,Footwear Item 13,Footwear,1990.0,1043.98
+119,Footwear Item 14,Footwear,2870.0,1871.31
+120,Footwear Item 15,Footwear,1040.0,528.24
+121,Footwear Item 16,Footwear,1550.0,963.41
+122,Footwear Item 17,Footwear,1690.0,860.55
+123,Footwear Item 18,Footwear,1540.0,1086.13
+124,Footwear Item 19,Footwear,2940.0,1495.8
+125,Footwear Item 20,Footwear,1520.0,988.08
+126,Footwear Item 21,Footwear,2230.0,1288.51
+127,Footwear Item 22,Footwear,1990.0,1377.95
+128,Footwear Item 23,Footwear,2940.0,1954.76
+129,Footwear Item 24,Footwear,2830.0,1562.39
+130,Footwear Item 25,Footwear,1070.0,723.29
+131,Footwear Item 26,Footwear,1110.0,655.68
+132,Footwear Item 27,Footwear,1110.0,780.76
+133,Footwear Item 28,Footwear,2500.0,1476.44
+134,Footwear Item 29,Footwear,2240.0,1482.24
+135,Footwear Item 30,Footwear,1270.0,679.48
+136,Footwear Item 31,Footwear,2310.0,1349.41
+137,Footwear Item 32,Footwear,790.0,476.81
+138,Footwear Item 33,Footwear,1160.0,814.39
+139,Footwear Item 34,Footwear,1500.0,1020.78
+140,Footwear Item 35,Footwear,2700.0,1482.42
+141,Accessories Item 1,Accessories,860.0,505.39
+142,Accessories Item 2,Accessories,480.0,247.33
+143,Accessories Item 3,Accessories,970.0,559.93
+144,Accessories Item 4,Accessories,710.0,461.14
+145,Accessories Item 5,Accessories,1040.0,595.77
+146,Accessories Item 6,Accessories,230.0,159.38
+147,Accessories Item 7,Accessories,460.0,288.76
+148,Accessories Item 8,Accessories,1180.0,599.93
+149,Accessories Item 9,Accessories,800.0,460.84
+150,Accessories Item 10,Accessories,990.0,590.05
+151,Accessories Item 11,Accessories,1180.0,620.02
+152,Accessories Item 12,Accessories,1100.0,596.0
+153,Accessories Item 13,Accessories,240.0,143.02
+154,Accessories Item 14,Accessories,720.0,487.75
+155,Accessories Item 15,Accessories,890.0,629.1
+156,Accessories Item 16,Accessories,940.0,510.75
+157,Accessories Item 17,Accessories,630.0,446.51
+158,Accessories Item 18,Accessories,1120.0,713.55
+159,Accessories Item 19,Accessories,860.0,453.58
+160,Accessories Item 20,Accessories,1100.0,672.72
+161,Accessories Item 21,Accessories,870.0,497.43
+162,Accessories Item 22,Accessories,900.0,559.77
+163,Accessories Item 23,Accessories,390.0,252.05
+164,Accessories Item 24,Accessories,580.0,385.46
+165,Accessories Item 25,Accessories,370.0,231.33
+166,Accessories Item 26,Accessories,610.0,416.89
+167,Accessories Item 27,Accessories,500.0,273.12
+168,Accessories Item 28,Accessories,990.0,627.13
+169,Accessories Item 29,Accessories,520.0,310.54
+170,Accessories Item 30,Accessories,880.0,538.96
+171,Accessories Item 31,Accessories,990.0,704.05
+172,Accessories Item 32,Accessories,940.0,606.25
+173,Accessories Item 33,Accessories,480.0,310.1
+174,Accessories Item 34,Accessories,820.0,426.85
+175,Accessories Item 35,Accessories,1150.0,634.42
+176,Home & Living Item 1,Home & Living,1520.0,1029.71
+177,Home & Living Item 2,Home & Living,930.0,474.46
+178,Home & Living Item 3,Home & Living,3940.0,2499.85
+179,Home & Living Item 4,Home & Living,3170.0,1902.61
+180,Home & Living Item 5,Home & Living,3590.0,2249.66
+181,Home & Living Item 6,Home & Living,2990.0,1747.58
+182,Home & Living Item 7,Home & Living,1840.0,979.74
+183,Home & Living Item 8,Home & Living,2880.0,2005.59
+184,Home & Living Item 9,Home & Living,3500.0,2431.81
+185,Home & Living Item 10,Home & Living,3200.0,1754.06
+186,Home & Living Item 11,Home & Living,3290.0,2148.7
+187,Home & Living Item 12,Home & Living,2070.0,1288.84
+188,Home & Living Item 13,Home & Living,3700.0,1948.79
+189,Home & Living Item 14,Home & Living,880.0,529.95
+190,Home & Living Item 15,Home & Living,2310.0,1439.05
+191,Home & Living Item 16,Home & Living,1540.0,1025.88
+192,Home & Living Item 17,Home & Living,1990.0,1351.81
+193,Home & Living Item 18,Home & Living,3610.0,2143.92
+194,Home & Living Item 19,Home & Living,3660.0,2189.05
+195,Home & Living Item 20,Home & Living,970.0,668.84
+196,Home & Living Item 21,Home & Living,2020.0,1344.09
+197,Home & Living Item 22,Home & Living,3420.0,1918.65
+198,Home & Living Item 23,Home & Living,3200.0,1941.16
+199,Home & Living Item 24,Home & Living,1260.0,751.93
+200,Home & Living Item 25,Home & Living,2970.0,1638.22
+201,Home & Living Item 26,Home & Living,1610.0,1121.31
+202,Home & Living Item 27,Home & Living,690.0,367.9
+203,Home & Living Item 28,Home & Living,1780.0,949.84
+204,Home & Living Item 29,Home & Living,1170.0,691.79
+205,Home & Living Item 30,Home & Living,1590.0,957.98
+206,Home & Living Item 31,Home & Living,620.0,423.61
+207,Home & Living Item 32,Home & Living,1800.0,1204.84
+208,Home & Living Item 33,Home & Living,3810.0,1921.37
+209,Home & Living Item 34,Home & Living,3570.0,2237.15
+210,Home & Living Item 35,Home & Living,2120.0,1499.69

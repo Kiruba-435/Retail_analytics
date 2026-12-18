@@ -1,0 +1,24 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI Desktop local session files
+powerbi/**/.pbi/localSettings.json
+powerbi/**/.pbi/editorSettings.json
+
+# Logs & temp files
+*.log
+*.tmp

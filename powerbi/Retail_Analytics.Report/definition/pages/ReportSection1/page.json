@@ -1,0 +1,70 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSection1",
+  "displayName": "1. Executive Summary",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "line_monthly",
+      "target": "donut_chan",
+      "type": "DataFilter"
+    },
+    {
+      "source": "line_monthly",
+      "target": "bar_cat",
+      "type": "DataFilter"
+    },
+    {
+      "source": "line_monthly",
+      "target": "bar_city_rev",
+      "type": "DataFilter"
+    },
+    {
+      "source": "donut_chan",
+      "target": "line_monthly",
+      "type": "DataFilter"
+    },
+    {
+      "source": "donut_chan",
+      "target": "bar_cat",
+      "type": "DataFilter"
+    },
+    {
+      "source": "donut_chan",
+      "target": "bar_city_rev",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_cat",
+      "target": "line_monthly",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_cat",
+      "target": "donut_chan",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_cat",
+      "target": "bar_city_rev",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_city_rev",
+      "target": "line_monthly",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_city_rev",
+      "target": "donut_chan",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_city_rev",
+      "target": "bar_cat",
+      "type": "DataFilter"
+    }
+  ]
+}

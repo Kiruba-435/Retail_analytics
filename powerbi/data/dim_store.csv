@@ -1,0 +1,41 @@
+store_id,store_name,city,store_type
+1,Store 01,Chennai,Outlet
+2,Store 02,Coimbatore,Mall
+3,Store 03,Madurai,Mall
+4,Store 04,Trichy,Outlet
+5,Store 05,Salem,High Street
+6,Store 06,Tirunelveli,Mall
+7,Store 07,Vellore,Mall
+8,Store 08,Erode,Mall
+9,Store 09,Chennai,Outlet
+10,Store 10,Coimbatore,Mall
+11,Store 11,Madurai,Outlet
+12,Store 12,Trichy,Outlet
+13,Store 13,Salem,Outlet
+14,Store 14,Tirunelveli,Mall
+15,Store 15,Vellore,Outlet
+16,Store 16,Erode,High Street
+17,Store 17,Chennai,Mall
+18,Store 18,Coimbatore,Mall
+19,Store 19,Madurai,Mall
+20,Store 20,Trichy,Mall
+21,Store 21,Salem,Mall
+22,Store 22,Tirunelveli,Outlet
+23,Store 23,Vellore,Outlet
+24,Store 24,Erode,Mall
+25,Store 25,Chennai,Outlet
+26,Store 26,Coimbatore,Mall
+27,Store 27,Madurai,Outlet
+28,Store 28,Trichy,Outlet
+29,Store 29,Salem,Outlet
+30,Store 30,Tirunelveli,Outlet
+31,Store 31,Vellore,High Street
+32,Store 32,Erode,Mall
+33,Store 33,Chennai,High Street
+34,Store 34,Coimbatore,Outlet
+35,Store 35,Madurai,High Street
+36,Store 36,Trichy,Mall
+37,Store 37,Salem,Mall
+38,Store 38,Tirunelveli,Outlet
+39,Store 39,Vellore,High Street
+40,Store 40,Erode,High Street

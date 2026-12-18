@@ -1,0 +1,70 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSection2",
+  "displayName": "2. Store & Product Performance",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "bar_store",
+      "target": "matrix_store",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_store",
+      "target": "col_disc",
+      "type": "DataFilter"
+    },
+    {
+      "source": "bar_store",
+      "target": "tbl_top_prod",
+      "type": "DataFilter"
+    },
+    {
+      "source": "matrix_store",
+      "target": "bar_store",
+      "type": "DataFilter"
+    },
+    {
+      "source": "matrix_store",
+      "target": "col_disc",
+      "type": "DataFilter"
+    },
+    {
+      "source": "matrix_store",
+      "target": "tbl_top_prod",
+      "type": "DataFilter"
+    },
+    {
+      "source": "col_disc",
+      "target": "bar_store",
+      "type": "DataFilter"
+    },
+    {
+      "source": "col_disc",
+      "target": "matrix_store",
+      "type": "DataFilter"
+    },
+    {
+      "source": "col_disc",
+      "target": "tbl_top_prod",
+      "type": "DataFilter"
+    },
+    {
+      "source": "tbl_top_prod",
+      "target": "bar_store",
+      "type": "DataFilter"
+    },
+    {
+      "source": "tbl_top_prod",
+      "target": "matrix_store",
+      "type": "DataFilter"
+    },
+    {
+      "source": "tbl_top_prod",
+      "target": "col_disc",
+      "type": "DataFilter"
+    }
+  ]
+}
